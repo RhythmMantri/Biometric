@@ -1,0 +1,15 @@
+# Python
+Backend/venv/
+Backend/__pycache__/
+Backend/*.pyc
+Backend/.env
+Backend/data/*.db
+
+# Node
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env
+
+# OS
+.DS_Store
+Thumbs.db
